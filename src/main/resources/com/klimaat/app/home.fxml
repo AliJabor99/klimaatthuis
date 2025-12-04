@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox spacing="20.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.klimaat.app.controllers.HomeController">
+    <padding>
+        <Insets bottom="30.0" left="40.0" right="40.0" top="30.0"/>
+    </padding>
+
+    <HBox alignment="CENTER_LEFT">
+        <Label text="Klimaat-Thuis" styleClass="title">
+            <font>
+                <Font name="System Bold" size="28.0"/>
+            </font>
+        </Label>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="Uitloggen" onAction="#handleLogout" styleClass="secondary-button"/>
+    </HBox>
+
+    <Separator/>
+
+    <Label text="Voer uw klimaatgegevens in:" styleClass="subtitle">
+        <font>
+            <Font size="16.0"/>
+        </font>
+    </Label>
+
+    <VBox spacing="15.0">
+        <VBox.margin>
+            <Insets top="10.0"/>
+        </VBox.margin>
+
+        <Label text="Isolatie kwaliteit:"/>
+        <ComboBox fx:id="isolationComboBox" maxWidth="300.0"/>
+
+        <Label text="Ramen status:">
+            <VBox.margin>
+                <Insets top="10.0"/>
+            </VBox.margin>
+        </Label>
+        <HBox spacing="20.0">
+            <RadioButton fx:id="windowsOpenRadio" text="Open"/>
+            <RadioButton fx:id="windowsClosedRadio" text="Dicht"/>
+        </HBox>
+
+        <Label text="Temperatuur binnen (°C):">
+            <VBox.margin>
+                <Insets top="10.0"/>
+            </VBox.margin>
+        </Label>
+        <TextField fx:id="insideTempField" promptText="Bijv. 21.5" maxWidth="300.0"/>
+
+        <Label text="Temperatuur buiten (°C):">
+            <VBox.margin>
+                <Insets top="10.0"/>
+            </VBox.margin>
+        </Label>
+        <TextField fx:id="outsideTempField" promptText="Bijv. 5.0" maxWidth="300.0"/>
+
+        <Button text="Bereken CO₂" onAction="#handleCalculate" styleClass="primary-button" maxWidth="300.0">
+            <VBox.margin>
+                <Insets top="30.0"/>
+            </VBox.margin>
+        </Button>
+    </VBox>
+</VBox>

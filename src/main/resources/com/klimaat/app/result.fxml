@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox spacing="20.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.klimaat.app.controllers.ResultController">
+    <padding>
+        <Insets bottom="30.0" left="40.0" right="40.0" top="30.0"/>
+    </padding>
+
+    <HBox alignment="CENTER_LEFT">
+        <Label text="Resultaat" styleClass="title">
+            <font>
+                <Font name="System Bold" size="28.0"/>
+            </font>
+        </Label>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="Uitloggen" onAction="#handleLogout" styleClass="secondary-button"/>
+    </HBox>
+
+    <Separator/>
+
+    <VBox spacing="10.0" styleClass="result-box">
+        <padding>
+            <Insets bottom="15.0" left="15.0" right="15.0" top="15.0"/>
+        </padding>
+
+        <Label text="Uw totale CO₂-uitstoot:" styleClass="result-label">
+            <font>
+                <Font name="System Bold" size="16.0"/>
+            </font>
+        </Label>
+        <Label fx:id="co2Label" text="0.00 kg per dag" styleClass="result-value">
+            <font>
+                <Font size="20.0"/>
+            </font>
+        </Label>
+
+        <Label text="Dat staat gelijk aan:" styleClass="result-label">
+            <font>
+                <Font name="System Bold" size="16.0"/>
+            </font>
+            <VBox.margin>
+                <Insets top="15.0"/>
+            </VBox.margin>
+        </Label>
+        <Label fx:id="kmLabel" text="0.00 kilometer" styleClass="result-value">
+            <font>
+                <Font size="20.0"/>
+            </font>
+        </Label>
+    </VBox>
+
+    <Label text="Tops - Wat goed gaat:" styleClass="section-title">
+        <font>
+            <Font name="System Bold" size="16.0"/>
+        </font>
+        <VBox.margin>
+            <Insets top="10.0"/>
+        </VBox.margin>
+    </Label>
+    <TextArea fx:id="topsArea" editable="false" wrapText="true" prefRowCount="3" styleClass="tops-area"/>
+
+    <Label text="Tips - Verbeterpunten:" styleClass="section-title">
+        <font>
+            <Font name="System Bold" size="16.0"/>
+        </font>
+        <VBox.margin>
+            <Insets top="10.0"/>
+        </VBox.margin>
+    </Label>
+    <TextArea fx:id="tipsArea" editable="false" wrapText="true" prefRowCount="4" styleClass="tips-area"/>
+
+    <HBox spacing="15.0" alignment="CENTER">
+        <VBox.margin>
+            <Insets top="20.0"/>
+        </VBox.margin>
+        <Button text="Nieuwe Berekening" onAction="#handleBackToHome" styleClass="primary-button"/>
+    </HBox>
+</VBox>

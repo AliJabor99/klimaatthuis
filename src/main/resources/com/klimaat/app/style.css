@@ -1,0 +1,313 @@
+/* 
+ * Klimaat-Thuis Styling
+ * Eco-vriendelijk kleurenschema geïnspireerd op natuur en duurzaamheid
+ */
+
+/* Kleurenpalet:
+ * Licht groen (achtergrond): #E8F5E3
+ * Donker groen (primair): #2D5F4C
+ * Teal/Petrol (accent): #1B5E6F
+ * Licht blauw (CO2): #8BC6D9
+ * Oranje (accent): #F4A261
+ * Wit/Cream: #FEFEF9
+ */
+
+/* ============================================
+   ALGEMENE STYLING
+   ============================================ */
+
+.root {
+    -fx-font-family: "Segoe UI", "Roboto", Arial, sans-serif;
+    -fx-background-color: #E8F5E3; /* Licht groen achtergrond */
+}
+
+/* ============================================
+   TITELS EN TEKST
+   ============================================ */
+
+.title {
+    -fx-text-fill: #2D5F4C; /* Donker groen */
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 2, 0, 0, 1);
+}
+
+.subtitle {
+    -fx-text-fill: #1B5E6F; /* Teal */
+    -fx-font-weight: bold;
+}
+
+.section-title {
+    -fx-text-fill: #2D5F4C;
+    -fx-font-weight: bold;
+}
+
+.label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #2D5F4C;
+}
+
+/* ============================================
+   BUTTONS
+   ============================================ */
+
+.button {
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-font-size: 14px;
+    -fx-padding: 12 24 12 24;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 4, 0, 0, 2);
+}
+
+.primary-button {
+    -fx-background-color: linear-gradient(to bottom, #2D5F4C, #1B5E6F);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.primary-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #1B5E6F, #2D5F4C);
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.primary-button:pressed {
+    -fx-background-color: #1B5E6F;
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+.secondary-button {
+    -fx-background-color: #8BC6D9; /* Licht blauw */
+    -fx-text-fill: #2D5F4C;
+    -fx-font-weight: bold;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #6FB8D1;
+}
+
+/* ============================================
+   TEXT FIELDS
+   ============================================ */
+
+.text-field, .password-field {
+    -fx-background-color: #FEFEF9;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #A8D5BA;
+    -fx-border-width: 2;
+    -fx-padding: 10;
+    -fx-font-size: 14px;
+    -fx-text-fill: #2D5F4C;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #2D5F4C;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, rgba(45,95,76,0.3), 6, 0, 0, 0);
+}
+
+.text-field:hover, .password-field:hover {
+    -fx-border-color: #1B5E6F;
+}
+
+/* ============================================
+   COMBOBOX
+   ============================================ */
+
+.combo-box {
+    -fx-background-color: #FEFEF9;
+    -fx-background-radius: 8;
+    -fx-border-color: #A8D5BA;
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+    -fx-font-size: 14px;
+}
+
+.combo-box:hover {
+    -fx-border-color: #2D5F4C;
+}
+
+.combo-box .list-cell {
+    -fx-background-color: #FEFEF9;
+    -fx-text-fill: #2D5F4C;
+}
+
+.combo-box .list-cell:hover {
+    -fx-background-color: #E8F5E3;
+}
+
+/* ============================================
+   HYPERLINKS
+   ============================================ */
+
+.hyperlink {
+    -fx-text-fill: #1B5E6F;
+    -fx-underline: false;
+    -fx-font-weight: bold;
+}
+
+.hyperlink:hover {
+    -fx-text-fill: #2D5F4C;
+    -fx-underline: true;
+}
+
+.hyperlink:visited {
+    -fx-text-fill: #1B5E6F;
+}
+
+/* ============================================
+   RADIO BUTTONS
+   ============================================ */
+
+.radio-button {
+    -fx-font-size: 14px;
+    -fx-text-fill: #2D5F4C;
+}
+
+.radio-button .radio {
+    -fx-background-radius: 1em;
+    -fx-border-color: #2D5F4C;
+    -fx-border-width: 2;
+}
+
+.radio-button:selected .radio {
+    -fx-background-color: #2D5F4C;
+}
+
+.radio-button .dot {
+    -fx-background-color: #FEFEF9;
+}
+
+/* ============================================
+   RESULT BOX
+   ============================================ */
+
+.result-box {
+    -fx-background-color: linear-gradient(to bottom, #FEFEF9, #F0F9F4);
+    -fx-background-radius: 15;
+    -fx-border-color: #2D5F4C;
+    -fx-border-radius: 15;
+    -fx-border-width: 3;
+    -fx-effect: dropshadow(gaussian, rgba(45,95,76,0.2), 8, 0, 0, 3);
+}
+
+.result-label {
+    -fx-text-fill: #1B5E6F;
+    -fx-font-weight: bold;
+}
+
+.result-value {
+    -fx-text-fill: #2D5F4C;
+    -fx-font-weight: bold;
+    -fx-font-size: 22px;
+}
+
+/* ============================================
+   TEXT AREAS
+   ============================================ */
+
+.text-area {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-font-size: 13px;
+    -fx-border-width: 2;
+}
+
+.tops-area {
+    -fx-background-color: #D4EDDA; /* Licht groen */
+    -fx-border-color: #2D5F4C;
+    -fx-text-fill: #155724;
+}
+
+.tops-area .content {
+    -fx-background-color: #D4EDDA;
+}
+
+.tips-area {
+    -fx-background-color: #FFF3CD; /* Licht geel/oranje */
+    -fx-border-color: #F4A261;
+    -fx-text-fill: #856404;
+}
+
+.tips-area .content {
+    -fx-background-color: #FFF3CD;
+}
+
+/* ============================================
+   SEPARATOR
+   ============================================ */
+
+.separator .line {
+    -fx-border-color: #A8D5BA;
+    -fx-border-width: 1;
+}
+
+/* ============================================
+   VBOX / HBOX CONTAINERS
+   ============================================ */
+
+VBox {
+    -fx-spacing: 10;
+}
+
+HBox {
+    -fx-spacing: 10;
+}
+
+/* ============================================
+   SCROLL PANE
+   ============================================ */
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+/* ============================================
+   CUSTOM STYLES
+   ============================================ */
+
+/* Eco badge/icon style */
+.eco-badge {
+    -fx-background-color: #2D5F4C;
+    -fx-background-radius: 20;
+    -fx-text-fill: white;
+    -fx-padding: 5 15 5 15;
+    -fx-font-weight: bold;
+}
+
+/* CO2 display style */
+.co2-display {
+    -fx-background-color: #8BC6D9;
+    -fx-background-radius: 10;
+    -fx-padding: 10;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* Temperature display */
+.temp-display {
+    -fx-background-color: #F4A261;
+    -fx-background-radius: 50%;
+    -fx-padding: 15;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* ============================================
+   ANIMATIES EN EFFECTEN
+   ============================================ */
+
+.button:hover {
+    -fx-cursor: hand;
+}
+
+/* Smooth transitions */
+* {
+    -fx-transition: all 0.3s ease;
+}
